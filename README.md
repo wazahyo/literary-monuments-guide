@@ -2,7 +2,7 @@
 
 『全国文学碑総覧』の概説をもとに、文学碑の歴史や分類、全国の集計、建立の変遷を図表で紹介する日本語のガイドです。
 
-[文学碑の世界を開く](https://wazahyo.github.io/literary-monuments-guide/)
+[文学碑の世界を開く（literary.wazahyo.jp）](https://literary.wazahyo.jp/)
 
 ## ローカルで見る
 
